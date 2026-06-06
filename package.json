@@ -1,0 +1,23 @@
+{
+  "name": "lte-system-information-decoder",
+  "version": "1.0.0",
+  "description": "Lightweight LTE MIB and SIB hex decoder (3GPP TS 36.331 oriented)",
+  "main": "lte_decoder.js",
+  "scripts": {
+    "example": "node example.js"
+  },
+  "keywords": [
+    "lte",
+    "3gpp",
+    "mib",
+    "sib",
+    "sib1",
+    "decoder",
+    "rrc",
+    "system-information"
+  ],
+  "license": "MIT",
+  "engines": {
+    "node": ">=12"
+  }
+}
